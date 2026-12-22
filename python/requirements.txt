@@ -2,7 +2,7 @@ backports.tarfile==1.2.0
 certifi==2026.5.20
 charset-normalizer==3.4.7
 customtkinter==5.2.2
-docutils==0.23
+docutils==0.23.1
 id==1.6.1
 idna==3.17
 importlib_metadata>=8.7.1
